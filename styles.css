@@ -325,3 +325,9 @@ footer .foot-bottom .hud{font-size:.84rem;color:var(--muted-2);text-transform:no
 
 /* Footer grid: extra padding hatao (grey band) */
 footer .foot-grid{padding:0}
+
+/* Real software screenshots (shots/ folder) - jab image na ho to emoji */
+.erp-media{position:relative}
+.erp-media .shot-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.erp-media .shot-img.ok + span{display:none}
+
