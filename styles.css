@@ -331,3 +331,9 @@ footer .foot-grid{padding:0}
 .erp-media .shot-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .erp-media .shot-img.ok + span{display:none}
 
+
+/* Software icon (shots/<id>-icon) - image na ho to emoji */
+.erp-ico-sm{position:relative;overflow:hidden}
+.erp-ico-sm .icon-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.erp-ico-sm .icon-img.ok + .badge-emo{display:none}
+
