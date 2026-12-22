@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="DotERP AI accounting automation">
+  <defs>
+    <style>
+      .sans{font-family:Inter,Arial,Helvetica,sans-serif}
+      .t{fill:#0f172a}.m{fill:#64748b}.s{fill:#475569}
+    </style>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+    <filter id="sh2" x="-5%" y="-5%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" rx="0" fill="#f6f8fb"/>
+  <circle cx="980" cy="160" r="220" fill="#eaf2ff"/>
+  <circle cx="260" cy="760" r="180" fill="#eefbf3"/>
+
+  <!-- main window -->
+  <g filter="url(#sh)">
+    <rect x="110" y="110" width="760" height="560" rx="22" fill="#ffffff" stroke="#dbe3ee" stroke-width="2"/>
+  </g>
+  <rect x="110" y="110" width="760" height="58" rx="22" fill="#fbfdff" stroke="#dbe3ee" stroke-width="2"/>
+  <rect x="110" y="148" width="760" height="20" fill="#fbfdff"/>
+  <line x1="110" y1="168" x2="870" y2="168" stroke="#e5eaf2" stroke-width="2"/>
+  <circle cx="142" cy="139" r="7" fill="#f87171"/><circle cx="164" cy="139" r="7" fill="#fbbf24"/><circle cx="186" cy="139" r="7" fill="#34d399"/>
+  <text x="430" y="145" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#1e293b">DotERP — AI Accounting Automation</text>
+
+  <!-- left menu -->
+  <rect x="140" y="198" width="170" height="440" rx="16" fill="#f8fafc" stroke="#e8edf4"/>
+  <rect x="154" y="222" width="142" height="44" rx="10" fill="#2563eb"/>
+  <text x="176" y="250" class="sans" font-size="16" font-weight="700" fill="#ffffff">Dashboard</text>
+  <text x="176" y="304" class="sans" font-size="15" fill="#475569">Auto Data Entry</text>
+  <text x="176" y="344" class="sans" font-size="15" fill="#475569">GST Automation</text>
+  <text x="176" y="384" class="sans" font-size="15" fill="#475569">Reconciliation</text>
+  <text x="176" y="424" class="sans" font-size="15" fill="#475569">Reports</text>
+  <text x="176" y="464" class="sans" font-size="15" fill="#475569">WhatsMarket</text>
+  <rect x="154" y="560" width="142" height="52" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="175" y="583" class="sans" font-size="13" font-weight="700" fill="#1d4ed8">AI Status</text>
+  <text x="175" y="601" class="sans" font-size="12" fill="#2563eb">● Running</text>
+
+  <!-- stat cards -->
+  <g filter="url(#sh2)">
+    <rect x="336" y="198" width="160" height="96" rx="16" fill="#ffffff" stroke="#e6ebf2"/>
+    <rect x="512" y="198" width="160" height="96" rx="16" fill="#ffffff" stroke="#e6ebf2"/>
+    <rect x="688" y="198" width="152" height="96" rx="16" fill="#ffffff" stroke="#e6ebf2"/>
+  </g>
+  <text x="356" y="228" class="sans" font-size="14" fill="#64748b">Vouchers Automated</text>
+  <text x="356" y="268" class="sans" font-size="32" font-weight="800" fill="#0f172a">2,540</text>
+  <text x="532" y="228" class="sans" font-size="14" fill="#64748b">GST Match</text>
+  <text x="532" y="268" class="sans" font-size="32" font-weight="800" fill="#16a34a">98%</text>
+  <text x="708" y="228" class="sans" font-size="14" fill="#64748b">Time Saved</text>
+  <text x="708" y="268" class="sans" font-size="32" font-weight="800" fill="#2563eb">60%</text>
+
+  <!-- main table -->
+  <g filter="url(#sh2)">
+    <rect x="336" y="318" width="504" height="320" rx="18" fill="#ffffff" stroke="#e6ebf2"/>
+  </g>
+  <text x="362" y="352" class="sans" font-size="20" font-weight="700" fill="#0f172a">Recent Automated Entries</text>
+  <rect x="730" y="330" width="86" height="30" rx="15" fill="#ecfdf5" stroke="#bbf7d0"/>
+  <text x="748" y="350" class="sans" font-size="12" font-weight="700" fill="#15803d">Live Sync</text>
+
+  <text x="362" y="390" class="sans" font-size="13" font-weight="700" fill="#64748b">TYPE</text>
+  <text x="500" y="390" class="sans" font-size="13" font-weight="700" fill="#64748b">PARTY / DETAIL</text>
+  <text x="700" y="390" class="sans" font-size="13" font-weight="700" fill="#64748b">STATUS</text>
+  <line x1="362" y1="402" x2="814" y2="402" stroke="#e8edf3"/>
+
+  <!-- row 1 -->
+  <rect x="356" y="418" width="80" height="28" rx="8" fill="#eff6ff"/>
+  <text x="370" y="437" class="sans" font-size="13" font-weight="700" fill="#2563eb">Sales</text>
+  <text x="500" y="437" class="sans" font-size="15" fill="#1e293b">Invoice #1042 — Sharma Traders</text>
+  <rect x="700" y="418" width="92" height="28" rx="14" fill="#dcfce7"/>
+  <text x="718" y="437" class="sans" font-size="12" font-weight="700" fill="#166534">Posted</text>
+
+  <!-- row 2 -->
+  <rect x="356" y="462" width="96" height="28" rx="8" fill="#f5f3ff"/>
+  <text x="368" y="481" class="sans" font-size="13" font-weight="700" fill="#7c3aed">Purchase</text>
+  <text x="500" y="481" class="sans" font-size="15" fill="#1e293b">Bill #889 — Metro Supplies</text>
+  <rect x="700" y="462" width="92" height="28" rx="14" fill="#dcfce7"/>
+  <text x="718" y="481" class="sans" font-size="12" font-weight="700" fill="#166534">Posted</text>
+
+  <!-- row 3 -->
+  <rect x="356" y="506" width="72" height="28" rx="8" fill="#fff7ed"/>
+  <text x="370" y="525" class="sans" font-size="13" font-weight="700" fill="#c2410c">Bank</text>
+  <text x="500" y="525" class="sans" font-size="15" fill="#1e293b">HDFC statement matched</text>
+  <rect x="700" y="506" width="110" height="28" rx="14" fill="#dcfce7"/>
+  <text x="714" y="525" class="sans" font-size="12" font-weight="700" fill="#166534">Reconciled</text>
+
+  <!-- row 4 -->
+  <rect x="356" y="550" width="58" height="28" rx="8" fill="#ecfeff"/>
+  <text x="370" y="569" class="sans" font-size="13" font-weight="700" fill="#0e7490">GST</text>
+  <text x="500" y="569" class="sans" font-size="15" fill="#1e293b">GSTR-3B data prepared</text>
+  <rect x="700" y="550" width="84" height="28" rx="14" fill="#fef3c7"/>
+  <text x="716" y="569" class="sans" font-size="12" font-weight="700" fill="#b45309">Review</text>
+
+  <line x1="362" y1="598" x2="814" y2="598" stroke="#e8edf3"/>
+  <text x="362" y="622" class="sans" font-size="13" fill="#64748b">AI processed 48 entries today</text>
+  <text x="748" y="622" class="sans" font-size="13" font-weight="700" fill="#2563eb">View all</text>
+
+  <!-- floating right card: AI extraction -->
+  <g filter="url(#sh)">
+    <rect x="820" y="360" width="300" height="260" rx="20" fill="#ffffff" stroke="#dbe3ee" stroke-width="2"/>
+  </g>
+  <rect x="820" y="360" width="300" height="52" rx="20" fill="#f8fbff"/>
+  <rect x="820" y="394" width="300" height="18" fill="#f8fbff"/>
+  <line x1="820" y1="412" x2="1120" y2="412" stroke="#e8edf3"/>
+  <circle cx="850" cy="386" r="14" fill="#eff6ff" stroke="#bfdbfe"/>
+  <path d="M844 386h12M851 380l5 6-5 6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+  <text x="874" y="392" class="sans" font-size="17" font-weight="700" fill="#0f172a">AI Document Reader</text>
+
+  <rect x="848" y="438" width="110" height="150" rx="12" fill="#f8fafc" stroke="#d7deea"/>
+  <rect x="860" y="452" width="54" height="8" rx="4" fill="#cbd5e1"/>
+  <line x1="860" y1="478" x2="944" y2="478" stroke="#dbe3ee" stroke-width="2"/>
+  <line x1="860" y1="494" x2="936" y2="494" stroke="#dbe3ee" stroke-width="2"/>
+  <line x1="860" y1="510" x2="942" y2="510" stroke="#dbe3ee" stroke-width="2"/>
+  <line x1="860" y1="526" x2="928" y2="526" stroke="#dbe3ee" stroke-width="2"/>
+  <line x1="860" y1="542" x2="940" y2="542" stroke="#dbe3ee" stroke-width="2"/>
+  <text x="862" y="574" class="sans" font-size="12" fill="#64748b">Bank Statement</text>
+
+  <path d="M972 512h28M992 504l8 8-8 8" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="1012" y="448" width="82" height="40" rx="10" fill="#ecfdf5" stroke="#bbf7d0"/>
+  <text x="1028" y="473" class="sans" font-size="13" font-weight="700" fill="#15803d">Date ✓</text>
+  <rect x="1012" y="498" width="82" height="40" rx="10" fill="#ecfdf5" stroke="#bbf7d0"/>
+  <text x="1022" y="523" class="sans" font-size="13" font-weight="700" fill="#15803d">Amount ✓</text>
+  <rect x="1012" y="548" width="82" height="40" rx="10" fill="#ecfdf5" stroke="#bbf7d0"/>
+  <text x="1024" y="573" class="sans" font-size="13" font-weight="700" fill="#15803d">Ledger ✓</text>
+
+  <!-- floating left bottom card -->
+  <g filter="url(#sh2)">
+    <rect x="120" y="700" width="320" height="110" rx="18" fill="#ffffff" stroke="#dbe3ee" stroke-width="2"/>
+  </g>
+  <circle cx="168" cy="755" r="28" fill="#dcfce7"/>
+  <path d="M156 755l8 8 18-18" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="212" y="746" class="sans" font-size="20" font-weight="700" fill="#0f172a">GST Filing Ready</text>
+  <text x="212" y="774" class="sans" font-size="14" fill="#64748b">Books reconciled &amp; validated</text>
+</svg>

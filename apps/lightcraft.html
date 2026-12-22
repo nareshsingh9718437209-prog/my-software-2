@@ -1,0 +1,331 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Excel to Tally software by DotERP — import vouchers, ledgers, masters and stock items from Excel or CSV into Tally Prime. Free Excel to Tally software (ExcelToTally) for fast, error-free posting.">
+  <meta name="keywords" content="excel to tally software, excel to tally, excel to tally import, import excel to tally prime, excel to tally tool, tally import from excel, ExcelToTally, free excel to tally software">
+  <meta property="og:title" content="Excel to Tally Software – ExcelToTally by DotERP">
+  <meta property="og:description" content="Excel to Tally software to import Excel/CSV data into Tally Prime in minutes. ExcelToTally by DotERP imports vouchers, ledgers and masters with mapping, validation and GST-ready data.">
+  <meta property="og:type" content="website">
+  <title>Excel to Tally Software – Import Excel to Tally Prime | ExcelToTally by DotERP</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ExcelToTally - Excel to Tally Software","applicationCategory":"BusinessApplication","operatingSystem":"Windows","description":"Excel to Tally software by DotERP to import vouchers, ledgers, masters and stock items from Excel or CSV into Tally Prime. Free Excel to Tally import software for businesses and accountants.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"DotERP"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Excel to Tally import?","acceptedAnswer":{"@type":"Answer","text":"Excel to Tally import is the process of moving data from an Excel or CSV file into Tally (including Tally Prime) without manual entry. An Excel to Tally tool maps your columns to Tally fields and posts vouchers, ledgers, masters or stock items in bulk."}},{"@type":"Question","name":"How do I import Excel data into Tally Prime?","acceptedAnswer":{"@type":"Answer","text":"Prepare your Excel or CSV file, map columns to Tally fields (date, ledger, amount, GST, etc.), validate the data, then import. ExcelToTally by DotERP guides you through mapping and checks errors before posting to Tally."}},{"@type":"Question","name":"What can I import from Excel to Tally?","acceptedAnswer":{"@type":"Answer","text":"You can import sales and purchase vouchers, payment and receipt entries, journal vouchers, ledgers, groups, stock items and masters from Excel or CSV into Tally, depending on your template."}},{"@type":"Question","name":"Is ExcelToTally free?","acceptedAnswer":{"@type":"Answer","text":"ExcelToTally is offered as a free Excel to Tally import tool by DotERP. Download DotERP to use the Excel to Tally importer along with other ERP modules."}},{"@type":"Question","name":"Does Excel to Tally import work with Tally Prime?","acceptedAnswer":{"@type":"Answer","text":"Yes. ExcelToTally is built to import Excel and CSV data into Tally Prime-compatible formats so your vouchers and masters post correctly into your Tally company."}}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    @media(max-width:900px){.steps-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:540px){.steps-grid{grid-template-columns:1fr}}
+    .step-card{background:#ffffff;border:1px solid var(--line);border-radius:14px;padding:20px}
+    .step-num{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#eff6ff;color:#1d4ed8;font-weight:800;font-size:13px;margin-bottom:12px}
+    .step-card h3{margin:0 0 8px;font-size:1.02rem;color:#000000}
+    .step-card p{margin:0;color:#1f2937;line-height:1.7;font-size:14px}
+    .import-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+    @media(max-width:640px){.import-list{grid-template-columns:1fr}}
+    .import-list li{display:flex;gap:10px;align-items:flex-start;color:#111827;line-height:1.65}
+    .import-list .tick{color:#166534;font-weight:800;flex:0 0 auto}
+    .note-box{background:#f8fafc;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:20px}
+    .note-box p{margin:0;color:#1f2937;line-height:1.75}
+  </style>
+</head>
+<body>
+  <nav id="site-nav" aria-label="DotERP">
+  <div class="nav-in">
+    <div class="nav-left">
+      <a class="logo-cell" href="../index.html" aria-label="DotERP home">
+        <span class="logo-text"><span class="brand-mark">D</span>DotERP</span>
+      </a>
+      <div class="nav-links">
+        <ul>
+          <li><a class="nav-item hud" href="../index.html" data-nav><span class="chip">Home</span></a></li>
+          <li class="has-dd">
+            <a class="nav-item hud" href="../studio.html" data-nav aria-haspopup="true"><span class="chip">ERP Suite <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></a>
+            <div class="dd-panel">
+              <a href="../apps/lightcraft.html">Excel to Tally <small>Free import tool</small></a>
+              <a href="../apps/vectorcraft.html">UdyamApp <small>Billing &amp; POS</small></a>
+              <a href="../whatsmarket.html">WhatsMarket <small>WhatsApp marketing</small></a>
+            </div>
+          </li>
+          <li class="has-dd">
+            <a class="nav-item hud" href="#" aria-haspopup="true"><span class="chip">Resources <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></a>
+            <div class="dd-panel">
+              <a href="../support.html" target="_blank" rel="noopener noreferrer">Guides <small>Help & FAQ</small></a>
+              <a href="../support.html">Support <small>Help &amp; FAQ</small></a>
+              <a href="../download.html">Download <small>All platforms</small></a>
+              <a href="../support.html" target="_blank" rel="noopener noreferrer">Book Demo <small>Free demo</small></a>
+            </div>
+          </li>
+          <li><a class="nav-item hud" href="../blog.html" data-nav><span class="chip">Blog</span></a></li>
+          <li><a class="nav-item hud" href="../support.html" data-nav><span class="chip">Support</span></a></li>
+          <li class="nav-sep"><a class="nav-item hud" href="../apps.html" data-nav><span class="chip">Modules</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="nav-right">
+      <a class="nav-item hud" href="../ai-automation.html" data-nav><span class="chip">AI Automation</span></a>
+      <a class="nav-item hud nav-pricing" href="../pricing.html"><span class="chip">Pricing</span></a>
+      <a class="icon-cell" href="../support.html" target="_blank" rel="noopener noreferrer" aria-label="Book Free Demo" title="Book Free Demo">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0 5.48 0 17.01 17.01 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+      </a>
+      <a class="launch-btn" href="../download.html">Download Free</a>
+      <button type="button" class="burger menu-toggle" id="menuBtn" aria-label="Open main menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a class="hud" href="../index.html">Home <span aria-hidden="true">→</span></a>
+    <a class="hud" href="../studio.html">ERP Suite <span aria-hidden="true">→</span></a>
+    <a class="hud" href="../restaurant-billing-software.html">Restaurant Billing <span aria-hidden="true">→</span></a>
+    <a class="hud" href="../vyapar-app.html">Vyapar App <span aria-hidden="true">→</span></a>
+    <a class="hud" href="../free-billing-software.html">Free Billing <span aria-hidden="true">→</span></a>
+    <a class="hud" href="../apps.html">Modules <span aria-hidden="true">→</span></a>
+    <a class="hud" href="../pricing.html">Pricing <span aria-hidden="true">→</span></a>
+    <a class="hud" href="../support.html" target="_blank" rel="noopener noreferrer">Demo <span aria-hidden="true">→</span></a>
+    <a class="hud" href="../support.html">Support <span aria-hidden="true">→</span></a>
+    <div class="mm-cta">
+      <a class="btn btn-outline" href="../support.html" target="_blank" rel="noopener noreferrer">Book Free Demo</a>
+      <a class="btn btn-primary" href="../download.html">Download Free</a>
+    </div>
+  </div>
+</nav>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-num">Excel to Tally <span>/ Software</span></div>
+        <div class="app-title" style="margin-bottom:18px;"><span class="erp-ico-sm" style="width:56px;height:56px;font-size:1.8rem;">📊</span><h1 class="display" style="font-size:clamp(2.4rem,6.5vw,5rem);">Excel to Tally Software</h1></div>
+        <p class="lead" style="margin-top:20px;max-width:860px;"><strong>ExcelToTally</strong> by DotERP is Excel to Tally software that lets you import vouchers, ledgers, masters and stock items from Excel or CSV into Tally Prime — fast, accurate and without manual entry.</p>
+        <div class="meta-row" style="margin-top:24px;"><span class="badge">Free Software</span><span class="badge">Tally Prime Ready</span><span class="badge">Excel &amp; CSV</span><span class="badge">GST Ready</span><span class="badge">Windows</span></div>
+        <div class="page-hero-actions">
+          <a class="btn btn-primary" href="../download.html">Download ExcelToTally Free</a>
+          <a class="btn btn-outline" href="../support.html">Book Free Demo</a>
+          <a class="btn btn-ghost" href="../tally-to-excel.html">Tally to Excel Export →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <div class="section-num">01 <span>What is Excel to Tally</span></div>
+            <h2 class="display">What is Excel to Tally software?</h2>
+          </div>
+          <p class="lead">Excel to Tally software moves your Excel data into Tally without typing every entry by hand.</p>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <p style="margin:0 0 14px;color:#1f2937;line-height:1.8;">Excel to Tally import means taking data you already have in an Excel sheet or CSV file and posting it directly into Tally (including Tally Prime). Instead of manually entering each voucher, ledger or item one by one, <strong>Excel to Tally software</strong> maps your columns to Tally fields and imports everything in bulk.</p>
+            <p style="margin:0;color:#1f2937;line-height:1.8;">ExcelToTally by DotERP is Excel to Tally software built for Indian businesses, accountants and bookkeepers who work in Excel but need clean, Tally-ready data — with GST fields, proper dates and ledger mapping handled for you.</p>
+          </div>
+          <div class="panel">
+            <h3 style="margin:0 0 14px;color:#000000;">Why use Excel to Tally software?</h3>
+            <ul class="import-list">
+              <li><span class="tick">✓</span><span>Save hours of manual Tally entry</span></li>
+              <li><span class="tick">✓</span><span>Reduce typing and calculation mistakes</span></li>
+              <li><span class="tick">✓</span><span>Import bulk vouchers in one go</span></li>
+              <li><span class="tick">✓</span><span>Keep GST and ledger data consistent</span></li>
+              <li><span class="tick">✓</span><span>Reuse existing Excel/CSV records</span></li>
+              <li><span class="tick">✓</span><span>Post clean data into Tally Prime</span></li>
+            </ul>
+            <div class="note-box"><p><strong>Tip:</strong> Keep your Excel columns clear (Date, Ledger, Amount, GST, Narration) for the fastest Excel to Tally software import.</p><p style="margin-top:10px;"><strong>Need the reverse?</strong> See our <a href="../tally-to-excel.html" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Tally to Excel software</a> page to export Tally data to Excel.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <div class="section-num">02 <span>What you can import</span></div>
+            <h2 class="display">Import Excel data into Tally Prime.</h2>
+          </div>
+          <p class="lead">ExcelToTally supports the entries businesses and accountants post every day.</p>
+        </div>
+        <div class="grid-3">
+          <div class="panel"><div class="idx">01</div><h3>Vouchers</h3><p>Import sales, purchase, payment, receipt, journal and contra vouchers from Excel to Tally with the right dates, ledgers and amounts.</p></div>
+          <div class="panel"><div class="idx">02</div><h3>Ledgers &amp; Groups</h3><p>Create or map ledgers and groups from your Excel sheet so entries post to the correct Tally accounts.</p></div>
+          <div class="panel"><div class="idx">03</div><h3>Masters &amp; Stock Items</h3><p>Import item masters, stock items, units and opening balances from CSV/Excel to Tally without retyping.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <div class="section-num">03 <span>How it works</span></div>
+            <h2 class="display">How to use Excel to Tally software.</h2>
+          </div>
+          <p class="lead">A simple flow — from spreadsheet to Tally-ready entries with Excel to Tally software.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card"><div class="step-num">1</div><h3>Prepare Excel/CSV</h3><p>Keep your data in Excel or CSV with clear columns like date, party, ledger, amount, GST and narration.</p></div>
+          <div class="step-card"><div class="step-num">2</div><h3>Map columns</h3><p>Match your Excel columns to Tally fields. ExcelToTally helps you map vouchers, ledgers and masters correctly.</p></div>
+          <div class="step-card"><div class="step-num">3</div><h3>Validate data</h3><p>Check for missing ledgers, wrong dates or amount mismatches before posting — avoid errors in Tally.</p></div>
+          <div class="step-card"><div class="step-num">4</div><h3>Import to Tally</h3><p>Post the verified data into Tally Prime. Your vouchers and masters appear in Tally, ready for reports and GST.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <div class="section-num">04 <span>Why ExcelToTally</span></div>
+            <h2 class="display">Excel to Tally software built for real work.</h2>
+          </div>
+          <p class="lead">ExcelToTally is part of the DotERP suite — practical, GST-ready, and made for Indian businesses.</p>
+        </div>
+        <div class="grid-3">
+          <div class="panel"><div class="idx">✓</div><h3>GST-compliant data</h3><p>Import GST-ready vouchers with tax fields so your Tally data stays usable for returns and reports.</p></div>
+          <div class="panel"><div class="idx">✓</div><h3>Tally Prime compatible</h3><p>Designed to work with Tally workflows — this Excel to Tally software imports data into Tally Prime without breaking your existing company data.</p></div>
+          <div class="panel"><div class="idx">✓</div><h3>Free to start</h3><p>Download DotERP and use this free Excel to Tally software. No manual re-entry, no copy-paste chaos.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <div class="section-num">05 <span>Who it's for</span></div>
+            <h2 class="display">Who needs Excel to Tally software?</h2>
+          </div>
+          <p class="lead">Anyone who keeps data in Excel but reports or files from Tally can use Excel to Tally software.</p>
+        </div>
+        <div class="grid-3">
+          <div class="panel"><div class="idx">📒</div><h3>Accountants &amp; Bookkeepers</h3><p>Post client vouchers from Excel to Tally quickly and spend time on review instead of data entry.</p><div style="margin-top:14px;"><a class="card-link" href="../bookkeeping.html">Bookkeeping software →</a></div></div>
+          <div class="panel"><div class="idx">🏪</div><h3>Business Owners</h3><p>Import sales, purchase and expense sheets into Tally Prime without depending on manual typing.</p><div style="margin-top:14px;"><a class="card-link" href="../studio.html">Explore DotERP suite →</a></div></div>
+          <div class="panel"><div class="idx">🏢</div><h3>CA &amp; Tally Users</h3><p>Move bulk masters and vouchers from Excel/CSV into Tally with mapping and validation before posting.</p><div style="margin-top:14px;"><a class="card-link" href="../download.html">Download DotERP →</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="center-head">
+          <div class="section-num">06 <span>FAQ</span></div>
+          <h2 class="display">Excel to Tally FAQs.</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>What is Excel to Tally import?</summary>
+            <div class="faq-body"><p>Excel to Tally import is the process of moving data from an Excel or CSV file into Tally (including Tally Prime) without manual entry. An Excel to Tally tool maps your columns to Tally fields and posts vouchers, ledgers, masters or stock items in bulk.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How do I import Excel data into Tally Prime?</summary>
+            <div class="faq-body"><p>Prepare your Excel or CSV file, map columns to Tally fields (date, ledger, amount, GST, etc.), validate the data, then import. ExcelToTally by DotERP guides you through mapping and checks errors before posting to Tally.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What can I import from Excel to Tally?</summary>
+            <div class="faq-body"><p>You can import sales and purchase vouchers, payment and receipt entries, journal vouchers, ledgers, groups, stock items and masters from Excel or CSV into Tally, depending on your template.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Is ExcelToTally free?</summary>
+            <div class="faq-body"><p>ExcelToTally is offered as a free Excel to Tally import tool by DotERP. <a href="../download.html" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">Download DotERP</a> to use the Excel to Tally importer along with other ERP modules.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Does Excel to Tally import work with Tally Prime?</summary>
+            <div class="faq-body"><p>Yes. ExcelToTally is built to import Excel and CSV data into Tally Prime-compatible formats so your vouchers and masters post correctly into your Tally company.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="split-head">
+          <div><div class="section-num">07 <span>Related guides</span></div><h2 class="display">Related Excel &amp; Tally guides.</h2></div>
+          <p class="lead">Explore more pages for Excel to Tally and Tally to Excel workflows.</p>
+        </div>
+        <div class="grid-3">
+          <div class="panel"><h3>Excel to Tally Import</h3><p>Step-by-step import of vouchers, ledgers and masters from Excel to Tally Prime.</p><div style="margin-top:14px;"><a class="card-link" href="../excel-to-tally-import.html">Open guide ?</a></div></div>
+          <div class="panel"><h3>Excel to Tally XML Converter</h3><p>Convert Excel data to Tally XML format for structured imports.</p><div style="margin-top:14px;"><a class="card-link" href="../excel-to-tally-xml-converter.html">Open guide ?</a></div></div>
+          <div class="panel"><h3>Excel to Tally XML</h3><p>Understand Excel to Tally XML and when to use it.</p><div style="margin-top:14px;"><a class="card-link" href="../excel-to-tally-xml.html">Open guide ?</a></div></div>
+          <div class="panel"><h3>Excel to XML for Tally</h3><p>Convert Excel sheets into XML for Tally import.</p><div style="margin-top:14px;"><a class="card-link" href="../excel-to-xml-for-tally.html">Open guide ?</a></div></div>
+          <div class="panel"><h3>Tally to Excel</h3><p>Export Tally data to Excel/CSV for reports and MIS.</p><div style="margin-top:14px;"><a class="card-link" href="../tally-to-excel.html">Open guide ?</a></div></div>
+          <div class="panel"><h3>How to Export Data from Tally to Excel</h3><p>Step-by-step guide to export Tally Prime reports to Excel.</p><div style="margin-top:14px;"><a class="card-link" href="../how-to-export-data-from-tally-to-excel.html">Open guide ?</a></div></div>
+          <div class="panel"><h3>How to Tally Data in Excel</h3><p>Match, compare and reconcile data in Excel before importing to Tally.</p><div style="margin-top:14px;"><a class="card-link" href="../how-to-tally-data-in-excel.html">Open guide ?</a></div></div>
+          <div class="panel"><h3>Excel to Tally Software</h3><p>Main landing page for Excel to Tally software by DotERP.</p><div style="margin-top:14px;"><a class="card-link" href="../excel-to-tally-software.html">Open page ?</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-box">
+          <div class="section-num" style="justify-content:center;margin-bottom:20px;">Excel to Tally Software · Free</div>
+          <h2 class="display">Try Excel to Tally software today.</h2>
+          <p>Download DotERP and use ExcelToTally — Excel to Tally software to import vouchers, ledgers and masters from Excel/CSV into Tally Prime without manual entry.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="../download.html">Download DotERP Free</a>
+            <a class="btn btn-outline" href="../support.html">Book Free Demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  ﻿<footer>
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-cell foot-brand" style="background:var(--bg)">
+        <span class="logo-text"><span class="brand-mark">D</span>DotERP</span>
+        <p>DotERP is the best accounting software in India for accounting, GST billing, inventory and payroll — with free Excel-to-Tally import included.</p>
+        <a class="hud hud-faint mail" href="mailto:support@doterp.com">support@doterp.com</a>
+      </div>
+      <nav class="foot-cell" aria-label="DotERP Suite" style="background:var(--bg)">
+        <p class="hud hud-faint">DotERP Suite</p>
+        <ul>
+          <li><a href="../studio.html">Overview</a></li>
+          <li><a href="../ai-automation.html">AI Automation</a></li>
+          <li><a href="../bookkeeping.html">Bookkeeping</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
+          <li><a href="../download.html">Download</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-cell" aria-label="ERP Modules" style="background:var(--bg)">
+        <p class="hud hud-faint">ERP Modules</p>
+        <ul>
+          <li><a href="../apps.html">All ERP Modules</a></li>
+          <li><a href="../apps/photocraft.html">AccountsERP</a></li>
+          <li><a href="../apps/vectorcraft.html">UdyamApp</a></li>
+          <li><a href="../apps/lightcraft.html">ExcelToTally</a></li>
+          <li><a href="../apps/filmcraft.html">InventoryERP</a></li>
+          <li><a href="../apps/pdfcraft.html">TaxERP</a></li>
+          <li><a href="../apps/effectcraft.html">PayrollERP</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-cell" aria-label="Resources" style="background:var(--bg)">
+        <p class="hud hud-faint">Resources</p>
+        <ul>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../apps/lightcraft.html">Excel to Tally</a></li>
+          <li><a href="../support.html">Support &amp; Guides</a></li>
+          <li><a href="../download.html">Download</a></li>
+          <li><a href="../support.html">Book Free Demo</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-cell" aria-label="Contact" style="background:var(--bg)">
+        <p class="hud hud-faint">Contact</p>
+        <ul>
+          <li><a href="../support.html">Book Free Demo</a></li>
+          <li><a href="mailto:support@doterp.com">Email Support</a></li>
+          <li><a href="../download.html">Download</a></li>
+          <li><a href="../pricing.html">Pricing</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p class="hud hud-faint">© 2026 DotERP</p>
+      <p class="hud hud-faint">GST-ready ERP for Indian businesses</p>
+    </div>
+  </div>
+</footer>
+  <script src="../script.js"></script>
+</body>
+</html>

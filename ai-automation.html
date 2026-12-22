@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI accounting automation software by DotERP. Automate data entry, GST, reconciliation and client communication — designed for Indian businesses, CAs and tax professionals.">
+  <meta name="keywords" content="AI accounting automation software, accounting automation, data entry automation, GST automation, WhatsApp automation, DotERP">
+  <meta property="og:title" content="AI Accounting Automation Software – DotERP">
+  <meta property="og:description" content="Automate bookkeeping, GST, data entry and client communication with DotERP AI automation.">
+  <meta property="og:type" content="website">
+  <title>AI Accounting Automation Software | DotERP</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DotERP AI Accounting Automation","applicationCategory":"BusinessApplication","operatingSystem":"Windows, Web","description":"AI accounting automation software by DotERP for data entry automation, GST automation, reconciliation and client communication.","publisher":{"@type":"Organization","name":"DotERP"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is DotERP AI Accounting Automation?","acceptedAnswer":{"@type":"Answer","text":"DotERP AI Accounting Automation helps businesses and accounting professionals automate repetitive tasks like data entry, reconciliation, GST workflows and client follow-ups, reducing manual work and errors."}},{"@type":"Question","name":"How does DotERP automate accounting with AI?","acceptedAnswer":{"@type":"Answer","text":"DotERP automates accounting in stages: collect documents and data, sort and validate entries, post/match data into accounting workflows, and generate GST-ready reports with fewer manual steps."}},{"@type":"Question","name":"Who can use DotERP AI Automation?","acceptedAnswer":{"@type":"Answer","text":"DotERP is designed for Indian businesses, accountants, CAs and tax professionals who want to save time on bookkeeping, GST and day-to-day accounting work."}},{"@type":"Question","name":"Does DotERP support GST automation?","acceptedAnswer":{"@type":"Answer","text":"Yes. DotERP supports GST-ready billing and accounting workflows, helping you keep records organized and reduce manual GST work."}}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .ai-pill-row{display:flex;gap:14px;flex-wrap:wrap;margin:22px 0 0}
+    .ai-pill{display:inline-flex;align-items:center;gap:10px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:#fff;color:#111827;font-weight:600;font-size:14px}
+    .ai-pill .dot{width:10px;height:10px;border-radius:50%;background:#2563eb;flex:0 0 auto}
+    .ai-pill.muted .dot{background:#94a3b8}
+    .ai-pill small{color:#64748b;font-weight:600;margin-left:4px}
+    /* Hero list (PDF-like) */
+    .ai-hero-list{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-direction:column;gap:14px}
+    .ai-hero-list li{display:flex;align-items:center;gap:14px;font-size:1.05rem;font-weight:600;color:#334155}
+    .ai-hero-list li.active{color:#0f172a}
+    .ai-dot{width:10px;height:10px;border-radius:50%;background:#cbd5e1;flex:0 0 auto;box-shadow:0 0 0 4px #f1f5f9}
+    .ai-hero-list li.active .ai-dot{background:#2563eb;box-shadow:0 0 0 4px #dbeafe}
+    .ai-soon{margin-left:8px;font-size:12px;font-weight:700;color:#64748b;background:#f1f5f9;border:1px solid #e2e8f0;padding:3px 8px;border-radius:999px}
+    .ai-trust-line{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+    .ai-trust-label{font-size:13px;font-weight:700;color:#475569;letter-spacing:.01em}
+    .ai-trust-tags{display:flex;flex-wrap:wrap;gap:10px 18px}
+    .ai-trust-tags span{font-size:13px;font-weight:600;color:#0f172a;display:inline-flex;align-items:center;gap:8px}
+    .ai-trust-tags span::before{content:"";width:6px;height:6px;border-radius:50%;background:#16a34a}
+    .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    @media(max-width:900px){.trust-grid{grid-template-columns:1fr}}
+    .trust-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+    .trust-card .stars{color:#f59e0b;font-size:18px;letter-spacing:2px;margin-bottom:10px}
+    .trust-card p{margin:0 0 12px;color:#1f2937;line-height:1.75}
+    .trust-card .who{font-size:13px;color:#475569;font-weight:600}
+    .how-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    @media(max-width:900px){.how-grid{grid-template-columns:1fr}}
+    .how-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+    .how-step{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:#eff6ff;color:#1d4ed8;font-weight:800;font-size:14px;margin-bottom:14px}
+    .how-card h3{margin:0 0 10px;font-size:1.3rem;color:#000}
+    .how-card p{margin:0;color:#1f2937;line-height:1.8}
+    .how-rows{display:flex;flex-direction:column;gap:72px;margin-top:24px}
+    .how-row{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
+    .how-visual{border-radius:12px;overflow:hidden}
+    .how-visual img{width:100%;height:auto;display:block}
+    .how-copy{padding:8px 0}
+    .how-kicker{margin:0 0 14px;font-size:clamp(1.8rem,3.5vw,3rem);line-height:1.15;font-weight:700;color:#000;letter-spacing:-.02em}
+    .how-copy p{margin:0;color:#374151;line-height:1.9;font-size:1.02rem;max-width:560px}
+    .how-btn{margin-top:24px}
+    @media(min-width:980px){
+      .how-row{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px}
+      .how-copy{padding:10px 24px}
+      .how-row.reverse .how-visual{order:2}
+      .how-row.reverse .how-copy{order:1}
+    }
+    .sol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    @media(max-width:900px){.sol-grid{grid-template-columns:1fr}}
+    .sol-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column}
+    .sol-icon{width:52px;height:52px;border-radius:14px;background:#eff6ff;color:#1d4ed8;display:grid;place-items:center;font-size:24px;margin-bottom:18px}
+    .sol-card h3{margin:0 0 10px;font-size:1.45rem;color:#000}
+    .sol-card p{margin:0;color:#1f2937;line-height:1.8;flex:1}
+    .sol-card .card-link{margin-top:18px}
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    @media(max-width:900px){.stats-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.stats-grid{grid-template-columns:1fr}}
+    .stat-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;text-align:center}
+    .stat-card .num{font-size:2rem;font-weight:800;color:#000;line-height:1}
+    .stat-card .lbl{margin-top:8px;color:#374151;font-size:14px;line-height:1.6}
+    .quote-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    @media(max-width:900px){.quote-grid{grid-template-columns:1fr}}
+    .quote-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+    .quote-card p{margin:0 0 14px;color:#1f2937;line-height:1.8}
+    .quote-card .who{font-size:13px;color:#475569;font-weight:700}
+    .quote-card .role{font-size:13px;color:#64748b}
+    .ai-hero-split{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
+    .ai-hero-art{width:100%;max-width:640px;margin:0 auto}
+    .ai-hero-art img{width:100%;height:auto;display:block;border-radius:18px}
+    @media(min-width:980px){.ai-hero-split{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px}.ai-hero-art{max-width:none}}
+  </style>
+</head>
+<body>
+  <nav id="site-nav" aria-label="DotERP">
+  <div class="nav-in">
+    <div class="nav-left">
+      <a class="logo-cell" href="index.html" aria-label="DotERP home"><span class="logo-text"><span class="brand-mark">D</span>DotERP</span></a>
+      <div class="nav-links">
+        <ul>
+          <li><a class="nav-item hud" href="index.html" data-nav><span class="chip">Home</span></a></li>
+          <li class="has-dd">
+            <a class="nav-item hud" href="studio.html" data-nav aria-haspopup="true"><span class="chip">ERP Suite <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></a>
+            <div class="dd-panel">
+              <a href="apps/lightcraft.html">Excel to Tally <small>Free import tool</small></a>
+              <a href="apps/vectorcraft.html">UdyamApp <small>Billing &amp; POS</small></a>
+              <a href="whatsmarket.html">WhatsMarket <small>WhatsApp marketing</small></a>
+            </div>
+          </li>
+          <li class="has-dd">
+            <a class="nav-item hud" href="#" aria-haspopup="true"><span class="chip">Resources <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></a>
+            <div class="dd-panel">
+              <a href="support.html" target="_blank" rel="noopener noreferrer">Guides <small>Help & FAQ</small></a>
+              <a href="support.html">Support <small>Help &amp; FAQ</small></a>
+              <a href="download.html">Download <small>All platforms</small></a>
+              <a href="support.html" target="_blank" rel="noopener noreferrer">Book Demo <small>Free demo</small></a>
+            </div>
+          </li>
+          <li><a class="nav-item hud" href="blog.html" data-nav><span class="chip">Blog</span></a></li>
+          <li><a class="nav-item hud" href="support.html" data-nav><span class="chip">Support</span></a></li>
+          <li class="nav-sep"><a class="nav-item hud" href="apps.html" data-nav><span class="chip">Modules</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="nav-right">
+      <a class="nav-item hud" href="ai-automation.html" data-nav><span class="chip">AI Automation</span></a>
+      <a class="nav-item hud nav-pricing" href="pricing.html"><span class="chip">Pricing</span></a>
+      <a class="icon-cell" href="support.html" target="_blank" rel="noopener noreferrer" aria-label="Book Free Demo" title="Book Free Demo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0 5.48 0 17.01 17.01 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg></a>
+      <a class="launch-btn" href="download.html">Download Free</a>
+      <button type="button" class="burger" id="menuBtn" aria-label="Open main menu" aria-expanded="false" aria-controls="mobileMenu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a class="hud" href="index.html">Home <span aria-hidden="true">→</span></a>
+    <a class="hud" href="studio.html">ERP Suite <span aria-hidden="true">→</span></a>
+    <a class="hud" href="restaurant-billing-software.html">Restaurant Billing <span aria-hidden="true">→</span></a>
+    <a class="hud" href="vyapar-app.html">Vyapar App <span aria-hidden="true">→</span></a>
+    <a class="hud" href="free-billing-software.html">Free Billing <span aria-hidden="true">→</span></a>
+    <a class="hud" href="apps.html">Modules <span aria-hidden="true">→</span></a>
+    <a class="hud" href="ai-automation.html">AI Automation <span aria-hidden="true">→</span></a>
+    <a class="hud" href="pricing.html">Pricing <span aria-hidden="true">→</span></a>
+    <a class="hud" href="support.html" target="_blank" rel="noopener noreferrer">Demo <span aria-hidden="true">→</span></a>
+    <a class="hud" href="support.html">Support <span aria-hidden="true">→</span></a>
+    <div class="mm-cta"><a class="btn btn-outline" href="support.html" target="_blank" rel="noopener noreferrer">Book Free Demo</a><a class="btn btn-primary" href="download.html">Download Free</a></div>
+  </div>
+</nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="ai-hero-split">
+          <div class="ai-hero-copy">
+            <h1 class="display" style="font-size:clamp(2.6rem,6.2vw,5.2rem);max-width:760px;margin-top:0;line-height:1.05;letter-spacing:-.03em;">AI Accounting<br>Automation Software</h1>
+            <p class="lead" style="margin-top:20px;max-width:620px;font-size:1.15rem;color:#374151;">Designed for Indian businesses, CAs and tax professionals</p>
+
+            <ul class="ai-hero-list" aria-label="Automation areas">
+              <li class="active"><span class="ai-dot"></span><span>Data Entry Automation</span></li>
+              <li><span class="ai-dot"></span><span>GST Automation</span></li>
+              <li><span class="ai-dot"></span><span>WhatsApp Automation <small class="ai-soon">Coming Soon</small></span></li>
+            </ul>
+
+            <div class="page-hero-actions" style="margin-top:30px;">
+              <a class="btn btn-primary" href="https://app.doterp.com" target="_blank" rel="noopener noreferrer">Login</a>
+              <a class="btn btn-outline" href="support.html">Start Free Demo</a>
+            </div>
+
+            <div class="ai-trust-line">
+              <span class="ai-trust-label">Trusted by businesses across India</span>
+              <div class="ai-trust-tags">
+                <span>GST Ready</span>
+                <span>Tally Friendly</span>
+                <span>Made in India</span>
+              </div>
+            </div>
+          </div>
+          <div class="ai-hero-art">
+            <img src="ai-automation-hero.svg" alt="DotERP AI accounting automation dashboard showing auto entry, GST reconciliation and reports" width="1200" height="900" loading="eager" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust -->
+    <section class="section">
+      <div class="container">
+        <div class="center-head">
+          <div class="section-num" style="justify-content:center;">01 <span>Trust</span></div>
+          <h2 class="display">Why Do Businesses &amp; CAs Trust DotERP?</h2>
+          <p class="lead" style="margin:16px auto 0;">Built for real accounting work — faster entries, fewer errors, and GST-ready books.</p>
+        </div>
+        <div class="trust-grid">
+          <div class="trust-card">
+            <div class="stars">★★★★★</div>
+            <p>“DotERP made our day-to-day accounting much easier. Billing, entries and reports are now in one place, and manual work has reduced a lot.”</p>
+            <div class="who">Business Owner</div>
+            <div class="role">Retail &amp; Trading</div>
+          </div>
+          <div class="trust-card">
+            <div class="stars">★★★★★</div>
+            <p>“The Excel to Tally workflow and GST-ready reports save us time every month. Our team can focus on review instead of typing entries.”</p>
+            <div class="who">Accountant</div>
+            <div class="role">Accounting &amp; Compliance</div>
+          </div>
+          <div class="trust-card">
+            <div class="stars">★★★★★</div>
+            <p>“Simple to use but powerful enough for real accounting. DotERP helps us keep books clean and ready for filing.”</p>
+            <div class="who">CA / Tax Professional</div>
+            <div class="role">Practice &amp; Advisory</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="center-head">
+          <div class="section-num" style="justify-content:center;">02 <span>How it works</span></div>
+          <h2 class="display">How Does DotERP Automate Accounting with AI?</h2>
+          <p class="lead" style="margin:16px auto 0;max-width:860px;">DotERP automates bookkeeping in four stages: client document collection, reconciliation, data entry, and GST filing, helping CAs reduce manual work and save time.</p>
+        </div>
+
+        <div class="how-rows">
+          <div class="how-row">
+            <div class="how-visual">
+              <img src="ai-how-1.webp" alt="Auto-Collect Documents with DotERP" loading="lazy">
+            </div>
+            <div class="how-copy">
+              <p class="how-kicker">Auto-Collect Documents</p>
+              <p>Gather all the documents straight from your clients through automated WhatsApp reminders and DotERP integration without any human intervention!</p>
+              <a class="btn btn-outline how-btn" href="auto-collect-documents.html">Know more details</a>
+            </div>
+          </div>
+
+          <div class="how-row reverse">
+            <div class="how-visual">
+              <img src="ai-how-2.webp" alt="Auto-Sort and Organise documents with DotERP" loading="lazy">
+            </div>
+            <div class="how-copy">
+              <p class="how-kicker">Auto-Sort &amp; Organise</p>
+              <p>Sort and segregate sale/purchase invoices, Excel, bank statements and ledgers from your clients automatically through WhatsApp. In case of missing documents, DotERP sends timely reminders to ensure you stay on track.</p>
+              <a class="btn btn-outline how-btn" href="auto-sort-organise.html">Know more details</a>
+            </div>
+          </div>
+
+          <div class="how-row">
+            <div class="how-visual">
+              <img src="ai-how-3.webp" alt="Data Entry Automation with DotERP" loading="lazy">
+            </div>
+            <div class="how-copy">
+              <p class="how-kicker">Data Entry Automation</p>
+              <p>We map your client’s data, smart-tag it and convert banking, sales and purchase data into accurate ledgers with Tally integration. All you have to do is cross-check and verify it in a single click.</p>
+              <a class="btn btn-outline how-btn" href="data-entry-automation.html">Know more details</a>
+            </div>
+          </div>
+
+          <div class="how-row reverse">
+            <div class="how-visual">
+              <img src="ai-how-4.webp" alt="GST Automation with DotERP" loading="lazy">
+            </div>
+            <div class="how-copy">
+              <p class="how-kicker">GST Automation</p>
+              <p>Embrace one ecosystem for all your document needs that not only collects all your vouchers from DotERP, Tally and WhatsMarket but also runs validations to help you file and reconcile GST effortlessly!</p>
+              <a class="btn btn-outline how-btn" href="gst-automation.html">Know more details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="center-head">
+          <div class="section-num" style="justify-content:center;">03 <span>Solutions</span></div>
+          <h2 class="display">Complete AI-Powered Accounting Automation Solutions</h2>
+          <p class="lead" style="margin:16px auto 0;">Streamline accounting workflows, reduce manual effort, and manage your business with DotERP.</p>
+        </div>
+        <div class="sol-grid">
+          <div class="sol-card">
+            <div class="sol-icon">📄</div>
+            <h3>Data Entry Automation</h3>
+            <p>Automate data entry from Excel, CSV, billing and business records. Map ledgers and create accurate accounting entries in fewer steps.</p>
+            <a class="card-link" href="data-entry-automation.html">Learn more →</a>
+          </div>
+          <div class="sol-card">
+            <div class="sol-icon">🧾</div>
+            <h3>GST Automation / Filing</h3>
+            <p>Simplify GST workflows with GST-ready invoices, clean records and reports. Reduce manual errors and keep your books filing-ready.</p>
+            <a class="card-link" href="gst-automation.html">Learn more →</a>
+          </div>
+          <div class="sol-card">
+            <div class="sol-icon">💬</div>
+            <h3>Client Communication (PMS)</h3>
+            <p>Automate WhatsApp reminders, follow-ups and customer communication. Collect responses and keep conversations organized with WhatsMarket.</p>
+            <a class="card-link" href="whatsmarket.html">Learn more →</a>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:28px;">
+          <p style="color:#374151;margin:0 0 14px;font-weight:500;">Our product experts are just a conversation away.</p>
+          <a class="btn btn-primary" href="support.html">Start Free Demo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results / Stats -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="center-head">
+          <div class="section-num" style="justify-content:center;">04 <span>Results</span></div>
+          <h2 class="display">Real Work. Better Results.</h2>
+          <p class="lead" style="margin:16px auto 0;">DotERP helps businesses and professionals save time, reduce errors, and work with confidence.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card"><div class="num">Less</div><div class="lbl">Manual data entry</div></div>
+          <div class="stat-card"><div class="num">Faster</div><div class="lbl">GST &amp; report preparation</div></div>
+          <div class="stat-card"><div class="num">Fewer</div><div class="lbl">Errors &amp; mismatches</div></div>
+          <div class="stat-card"><div class="num">Better</div><div class="lbl">Business visibility</div></div>
+        </div>
+        <div class="quote-grid" style="margin-top:22px;">
+          <div class="quote-card">
+            <p>“Manual data entry was our biggest headache. With DotERP, billing to accounting is smoother and our workload is much lighter.”</p>
+            <div class="who">Business User</div>
+            <div class="role">SME Owner</div>
+          </div>
+          <div class="quote-card">
+            <p>“DotERP’s automation helps us avoid mistakes and keep records clean. Reports and GST work feel much more manageable now.”</p>
+            <div class="who">Accounting Professional</div>
+            <div class="role">CA / Tax Practice</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="center-head">
+          <div class="section-num" style="justify-content:center;">05 <span>FAQ</span></div>
+          <h2 class="display">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>What is DotERP AI Accounting Automation?</summary><div class="faq-body"><p>DotERP AI Accounting Automation helps businesses and accounting professionals automate repetitive tasks like data entry, reconciliation, GST workflows and client follow-ups, reducing manual work and errors.</p></div></details>
+          <details class="faq-item"><summary>How does DotERP automate accounting with AI?</summary><div class="faq-body"><p>DotERP automates accounting in stages: collect documents and data, sort and validate entries, post/match data into accounting workflows, and generate GST-ready reports with fewer manual steps.</p></div></details>
+          <details class="faq-item"><summary>Who can use DotERP AI Automation?</summary><div class="faq-body"><p>DotERP is designed for Indian businesses, accountants, CAs and tax professionals who want to save time on bookkeeping, GST and day-to-day accounting work.</p></div></details>
+          <details class="faq-item"><summary>Does DotERP support GST automation?</summary><div class="faq-body"><p>Yes. DotERP supports GST-ready billing and accounting workflows, helping you keep records organized and reduce manual GST work.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-box">
+          <h2 class="display">Streamline Your Workflow with DotERP</h2>
+          <p>Get started today and simplify your accounting process!</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="support.html">Start Free Demo</a>
+            <a class="btn btn-outline" href="download.html">Download DotERP</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  ﻿<footer>
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-cell foot-brand" style="background:var(--bg)">
+        <span class="logo-text"><span class="brand-mark">D</span>DotERP</span>
+        <p>DotERP is the best accounting software in India for accounting, GST billing, inventory and payroll — with free Excel-to-Tally import included.</p>
+        <a class="hud hud-faint mail" href="mailto:support@doterp.com">support@doterp.com</a>
+      </div>
+      <nav class="foot-cell" aria-label="DotERP Suite" style="background:var(--bg)">
+        <p class="hud hud-faint">DotERP Suite</p>
+        <ul>
+          <li><a href="studio.html">Overview</a></li>
+          <li><a href="ai-automation.html">AI Automation</a></li>
+          <li><a href="bookkeeping.html">Bookkeeping</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="download.html">Download</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-cell" aria-label="ERP Modules" style="background:var(--bg)">
+        <p class="hud hud-faint">ERP Modules</p>
+        <ul>
+          <li><a href="apps.html">All ERP Modules</a></li>
+          <li><a href="apps/photocraft.html">AccountsERP</a></li>
+          <li><a href="apps/vectorcraft.html">UdyamApp</a></li>
+          <li><a href="apps/lightcraft.html">ExcelToTally</a></li>
+          <li><a href="apps/filmcraft.html">InventoryERP</a></li>
+          <li><a href="apps/pdfcraft.html">TaxERP</a></li>
+          <li><a href="apps/effectcraft.html">PayrollERP</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-cell" aria-label="Resources" style="background:var(--bg)">
+        <p class="hud hud-faint">Resources</p>
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="apps/lightcraft.html">Excel to Tally</a></li>
+          <li><a href="support.html">Support &amp; Guides</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="support.html">Book Free Demo</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-cell" aria-label="Contact" style="background:var(--bg)">
+        <p class="hud hud-faint">Contact</p>
+        <ul>
+          <li><a href="support.html">Book Free Demo</a></li>
+          <li><a href="mailto:support@doterp.com">Email Support</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p class="hud hud-faint">© 2026 DotERP</p>
+      <p class="hud hud-faint">GST-ready ERP for Indian businesses</p>
+    </div>
+  </div>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>

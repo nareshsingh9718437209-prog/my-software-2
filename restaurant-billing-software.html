@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Best restaurant billing software in India — table orders, KOT printing, split bills, GST billing, UPI payments and day-end reports by DotERP UdyamApp. Try free demo.">
+  <meta property="og:title" content="Restaurant Billing Software in India – DotERP UdyamApp">
+  <meta property="og:description" content="Table orders, kitchen tickets (KOT), split bills and GST billing for restaurants, cafes and food outlets — with UdyamApp by DotERP.">
+  <meta property="og:type" content="website">
+  <title>Restaurant Billing Software in India – DotERP UdyamApp | POS, KOT & GST Billing</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DotERP UdyamApp Restaurant Billing Software","applicationCategory":"BusinessApplication","operatingSystem":"Windows","description":"Restaurant billing software in India — table orders, kitchen order tickets, split bills, GST billing and day-end reports.","offers":{"@type":"Offer","price":"399","priceCurrency":"INR"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is restaurant billing software?","acceptedAnswer":{"@type":"Answer","text":"Restaurant billing software helps restaurants take table orders, send kitchen order tickets, create GST bills, record payments and track ingredient stock — all from one place, replacing manual KOT slips and bill books."}},{"@type":"Question","name":"Does DotERP restaurant billing software support GST bills?","acceptedAnswer":{"@type":"Answer","text":"Yes. Bills carry your GSTIN and item tax rates automatically, and sales registers are generated from your bills for GSTR filing."}},{"@type":"Question","name":"Can we split a restaurant bill among guests?","acceptedAnswer":{"@type":"Answer","text":"Yes. Restaurant bills can be split item-wise or by amount, and settled with mixed payments such as UPI, cash and card on the same table."}},{"@type":"Question","name":"Is DotERP useful for a small cafe or single-counter food outlet?","acceptedAnswer":{"@type":"Answer","text":"Yes. Small cafes and food outlets get fast counter billing, menu management, stock updates and day-end reports without a complex setup."}}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .whatis-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:start}
+    @media(max-width:900px){.whatis-grid{grid-template-columns:1fr}}
+    .whatis-text p{color:#1f2937;line-height:1.75;margin:0 0 14px}
+    .whatis-text strong{color:#000000}
+    .example-box{background:#f8fafc;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:16px}
+    .example-box p{margin:0}
+    .billboard{background:#ffffff;border:1px solid var(--line-strong);border-radius:18px;box-shadow:0 24px 60px rgba(15,23,42,.14);overflow:hidden}
+    .bb-head{padding:16px 20px;border-bottom:1px dashed var(--line-strong);text-align:center}
+    .bb-head p{margin:0}
+    .bb-row{display:flex;justify-content:space-between;align-items:center;padding:9px 20px;font-size:13.5px;color:#111827;border-bottom:1px solid #eef2f7}
+    .bb-row.total{font-weight:800;color:#000000;border-bottom:none;background:#f8fafc}
+    .bb-pay{margin:12px 20px;background:#dcfce7;color:#166534;border-radius:10px;padding:9px 12px;font-weight:800;font-size:13px;text-align:center}
+    .barcode{height:44px;margin:14px 20px 6px;background:repeating-linear-gradient(90deg,#111111 0 2px,transparent 2px 5px,#111111 5px 6px,transparent 6px 10px,#111111 10px 13px,transparent 13px 16px)}
+    .bb-num{margin:0;text-align:center;font-size:11px;letter-spacing:.35em;color:#374151;padding-bottom:16px}
+    .feat-vis{height:88px;border-radius:12px;background:linear-gradient(135deg,#eff6ff,#dbeafe);display:flex;align-items:center;justify-content:center;margin-bottom:16px;overflow:hidden}
+    .feat-vis svg{width:46px;height:46px;color:#2563eb}
+  </style>
+</head>
+<body>
+  <nav id="site-nav" aria-label="DotERP">
+  <div class="nav-in">
+    <div class="nav-left">
+      <a class="logo-cell" href="index.html" aria-label="DotERP home">
+        <span class="logo-text"><span class="brand-mark">D</span>DotERP</span>
+      </a>
+      <div class="nav-links">
+        <ul>
+          <li><a class="nav-item hud" href="index.html" data-nav><span class="chip">Home</span></a></li>
+          <li class="has-dd">
+            <a class="nav-item hud" href="studio.html" data-nav aria-haspopup="true"><span class="chip">ERP Suite <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></a>
+            <div class="dd-panel">
+              <a href="apps/lightcraft.html">Excel to Tally <small>Free import tool</small></a>
+              <a href="apps/vectorcraft.html">UdyamApp <small>Billing &amp; POS</small></a>
+              <a href="whatsmarket.html">WhatsMarket <small>WhatsApp marketing</small></a>
+            </div>
+          </li>
+          <li class="has-dd">
+            <a class="nav-item hud" href="#" aria-haspopup="true"><span class="chip">Resources <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></a>
+            <div class="dd-panel">
+              <a href="support.html" target="_blank" rel="noopener noreferrer">Guides <small>Help & FAQ</small></a>
+              <a href="support.html">Support <small>Help &amp; FAQ</small></a>
+              <a href="download.html">Download <small>All platforms</small></a>
+              <a href="support.html" target="_blank" rel="noopener noreferrer">Book Demo <small>Free demo</small></a>
+            </div>
+          </li>
+          <li><a class="nav-item hud" href="blog.html" data-nav><span class="chip">Blog</span></a></li>
+          <li><a class="nav-item hud" href="support.html" data-nav><span class="chip">Support</span></a></li>
+          <li class="nav-sep"><a class="nav-item hud" href="apps.html" data-nav><span class="chip">Modules</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="nav-right">
+      <a class="nav-item hud" href="ai-automation.html" data-nav><span class="chip">AI Automation</span></a>
+      <a class="nav-item hud nav-pricing" href="pricing.html"><span class="chip">Pricing</span></a>
+      <a class="icon-cell" href="support.html" target="_blank" rel="noopener noreferrer" aria-label="Book Free Demo" title="Book Free Demo">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0 .032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+      </a>
+      <a class="launch-btn" href="download.html">Download Free</a>
+      <button type="button" class="burger menu-toggle" id="menuBtn" aria-label="Open main menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a class="hud" href="index.html">Home <span aria-hidden="true">→</span></a>
+    <a class="hud" href="studio.html">ERP Suite <span aria-hidden="true">→</span></a>
+    <a class="hud" href="restaurant-billing-software.html">Restaurant Billing <span aria-hidden="true">→</span></a>
+    <a class="hud" href="vyapar-app.html">Vyapar App <span aria-hidden="true">→</span></a>
+    <a class="hud" href="free-billing-software.html">Free Billing <span aria-hidden="true">→</span></a>
+    <a class="hud" href="apps.html">Modules <span aria-hidden="true">→</span></a>
+    <a class="hud" href="pricing.html">Pricing <span aria-hidden="true">→</span></a>
+    <a class="hud" href="support.html" target="_blank" rel="noopener noreferrer">Demo <span aria-hidden="true">→</span></a>
+    <a class="hud" href="support.html">Support <span aria-hidden="true">→</span></a>
+    <div class="mm-cta">
+      <a class="btn btn-outline" href="support.html" target="_blank" rel="noopener noreferrer">Book Free Demo</a>
+      <a class="btn btn-primary" href="download.html">Download Free</a>
+    </div>
+  </div>
+</nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-num">Billing <span>/ Restaurant</span></div>
+        <div class="app-title" style="margin-bottom:18px;"><span class="erp-ico-sm" style="width:56px;height:56px;font-size:1.8rem;">🍽️</span><h1 class="display" style="font-size:clamp(2.4rem,6vw,4.6rem);">Restaurant Billing Software in India</h1></div>
+        <p class="lead" style="margin-top:20px;">Fast, GST-ready restaurant billing built for cafes, restaurants and food outlets — table orders, kitchen tickets (KOT), split bills and UPI payments, with ingredient stock updating on every order. No more manual KOT slips or bill books.</p>
+        <div class="meta-row" style="margin-top:24px;"><span class="badge">GST Billing</span><span class="badge">KOT Ready</span><span class="badge">Table Orders</span><span class="badge">UPI · Cash · Card</span></div>
+        <div class="page-hero-actions">
+          <a class="btn btn-primary" href="download.html">Download DotERP</a>
+          <a class="btn btn-outline" href="support.html">Book Free Demo</a>
+          <a class="btn btn-ghost" href="billing-software-for-retail-shop.html">For retail shops →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-num">01 <span>Introduction</span></div>
+        <div class="whatis-grid">
+          <div class="whatis-text">
+            <h2 class="display" style="font-size:clamp(2rem,4vw,3.2rem);margin-bottom:16px;">What is Restaurant Billing Software?</h2>
+            <p>Restaurant billing software is a tool that helps restaurants create bills, manage table orders, send kitchen tickets, record payments, and handle daily sales from one place. It replaces manual KOT slips and bill books with fast, accurate, and organized digital billing.</p>
+            <p><strong>UdyamApp by DotERP is restaurant billing software built for Indian food businesses.</strong> Take orders table-wise, print KOT for the kitchen, split bills between guests, and check day-end sales reports on desktop or web — with ingredient stock updating automatically.</p>
+            <div class="example-box">
+              <p><strong>For example:</strong> when guests at Table 4 finish their meal, you can quickly generate their bill, split it if needed, record UPI or cash payment, and close the table — while your stock and daily sales update at the same time. This reduces billing errors, avoids stock mismatch, and helps you understand daily sales better.</p>
+            </div>
+            <div style="margin-top:18px;"><a class="card-link" href="apps/vectorcraft.html">See UdyamApp billing features →</a></div>
+          </div>
+          <div class="billboard" role="img" aria-label="Sample restaurant GST bill created with DotERP restaurant billing software">
+            <div class="bb-head">
+              <p style="font-weight:800;font-size:16px;color:#000000;">Spice Garden Restaurant</p>
+              <p style="font-size:11.5px;color:#374151;margin-top:2px;">GSTIN 22ABCDE1234F1Z5 · Table T4 · Bill INV-1042</p>
+            </div>
+            <div class="bb-row"><span>Paneer Butter Masala × 1</span><strong>₹280</strong></div>
+            <div class="bb-row"><span>Butter Naan × 4</span><strong>₹160</strong></div>
+            <div class="bb-row"><span>Cold Coffee × 2</span><strong>₹180</strong></div>
+            <div class="bb-row"><span>Subtotal</span><span>₹620</span></div>
+            <div class="bb-row"><span>GST (5%)</span><span>₹31</span></div>
+            <div class="bb-row total"><span>Total</span><span>₹651</span></div>
+            <p class="bb-pay">✓ UPI Payment Received</p>
+            <div class="barcode" aria-hidden="true"></div>
+            <p class="bb-num">8901234567890</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <div class="section-num">02 <span>Key features</span></div>
+            <h2 class="display">Key Features of DotERP Restaurant Billing Software</h2>
+          </div>
+          <p class="lead">Restaurant billing is about speed during service hours — every feature below is designed for that moment.</p>
+        </div>
+        <div class="grid-3">
+          <div class="panel"><div class="feat-vis" aria-hidden="true"><!-- Real image: table order screen yahan add hogi --><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div><div class="idx">01</div><h3>Table Billing &amp; Orders</h3><p>Create orders table-wise, add running items, and merge, split or transfer tables as guests move — without paper slips.</p></div>
+          <div class="panel"><div class="feat-vis" aria-hidden="true"><!-- Real image: KOT print screenshot yahan add hogi --><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17h16"/><path d="M5 17a7 7 0 0 1 14 0"/><circle cx="12" cy="7" r="1.4"/><path d="M2 21h20"/></svg></div><div class="idx">02</div><h3>Kitchen Order Ticket (KOT)</h3><p>Print or send the KOT to your kitchen the moment an order is taken, so preparation starts instantly and nothing is missed.</p></div>
+          <div class="panel"><div class="feat-vis" aria-hidden="true"><!-- Real image: menu management screenshot yahan add hogi --><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></div><div class="idx">03</div><h3>Menu Management</h3><p>Categories, items and modifiers like extra cheese or less spicy — your full menu, organized for fast order entry.</p></div>
+          <div class="panel"><div class="feat-vis" aria-hidden="true"><!-- Real image: split bill screenshot yahan add hogi --><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M12 8l6-4"/><path d="M12 8L6 4"/><path d="M12 16l6 4"/><path d="M12 16L6 20"/></svg></div><div class="idx">04</div><h3>Split &amp; Multiple Payments</h3><p>Split a bill item-wise or by amount among guests, and settle with mixed payments — UPI, cash and card on the same table.</p></div>
+          <div class="panel"><div class="feat-vis" aria-hidden="true"><!-- Real image: GST invoice screenshot yahan add hogi --><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="idx">05</div><h3>GST Billing &amp; Ingredient Stock</h3><p>GST bills with automatic tax rates, while ingredient stock deducts with every order — your kitchen stock always matches the shelf.</p></div>
+          <div class="panel"><div class="feat-vis" aria-hidden="true"><!-- Real image: day-end reports screenshot yahan add hogi --><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="21" x2="21" y2="21"/><line x1="7" y1="21" x2="7" y2="14"/><line x1="12" y1="21" x2="12" y2="9"/><line x1="17" y1="21" x2="17" y2="4"/></svg></div><div class="idx">06</div><h3>Day-End Reports</h3><p>Sales by table, item and payment mode at day end — know exactly what you earned, in cash, UPI and card.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <div class="section-num">03 <span>How it works</span></div>
+            <h2 class="display">Three steps during service.</h2>
+          </div>
+          <p class="lead">From order to settled bill without paper slips — and your books update themselves.</p>
+        </div>
+        <div class="grid-3">
+          <div class="panel"><div class="idx">Step 1</div><h3>Take the order</h3><p>Select the table and add items from your menu — categories and modifiers make entry fast, even during rush hours.</p></div>
+          <div class="panel"><div class="idx">Step 2</div><h3>Kitchen prepares</h3><p>The KOT reaches your kitchen instantly. Add running items any time — the bill keeps updating.</p></div>
+          <div class="panel"><div class="idx">Step 3</div><h3>Bill &amp; close table</h3><p>Print or share the GST bill, record UPI, cash or split payment, and close the table. Stock updates automatically.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <div class="section-num">04 <span>Every food business</span></div>
+            <h2 class="display">Built for every kind of food business.</h2>
+          </div>
+          <p class="lead">Different food businesses bill differently — DotERP handles the variations that manual registers cannot.</p>
+        </div>
+        <div class="grid-3">
+          <div class="panel"><div class="idx">🍽️ Dine-in</div><h3>Restaurants &amp; Cafes</h3><p>Table orders, KOT printing and split bills for dine-in restaurants and cafes of every size.</p></div>
+          <div class="panel"><div class="idx">🥐 Bakery &amp; Sweets</div><h3>Bakeries &amp; Sweet Shops</h3><p>Fast counter billing for bakeries and sweet shops with item-wise daily sales reports.</p></div>
+          <div class="panel"><div class="idx">🚚 Takeaway &amp; Delivery</div><h3>Cloud Kitchens &amp; Takeaway</h3><p>Quick counter and takeaway bills with payment tracking for every order, channel-wise.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <div class="section-num">05 <span>Why switch</span></div>
+            <h2 class="display">From KOT slips to smart billing.</h2>
+          </div>
+          <p class="lead">Paper KOT slips feel simple — until a busy night mixes up tables, items and payments.</p>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <h3 style="margin-bottom:16px;">With manual slips &amp; bill books</h3>
+            <ul class="check-list">
+              <li>Same order written for kitchen, bill and accounts</li>
+              <li>Table bill totals calculated by hand — errors included</li>
+              <li>No idea which items actually make money</li>
+              <li>Stock deducted manually, mismatch every month</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3 style="margin-bottom:16px;">With DotERP Restaurant Billing</h3>
+            <ul class="check-list">
+              <li>One order updates kitchen ticket, bill, accounts and stock together</li>
+              <li>Split bills and mixed payments settled in seconds</li>
+              <li>Automatic day-end report — cash, UPI and card wise</li>
+              <li>Item-wise sales and profit visible at a glance</li>
+            </ul>
+            <div style="margin-top:16px;"><a class="card-link" href="apps/vectorcraft.html">See UdyamApp billing features →</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="center-head">
+          <div class="section-num">06 <span>FAQ</span></div>
+          <h2 class="display">Restaurant billing FAQs.</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>What is restaurant billing software?</summary>
+            <div class="faq-body"><p>Restaurant billing software helps restaurants take table orders, send kitchen order tickets, create GST bills, record payments and track ingredient stock — all from one place, replacing manual KOT slips and bill books.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Does DotERP restaurant billing software support GST bills?</summary>
+            <div class="faq-body"><p>Yes. Bills carry your GSTIN and item tax rates automatically, and sales registers are generated from your bills for GSTR filing.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Can we split a restaurant bill among guests?</summary>
+            <div class="faq-body"><p>Yes. Restaurant bills can be split item-wise or by amount, and settled with mixed payments such as UPI, cash and card on the same table.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Is DotERP useful for a small cafe or single-counter food outlet?</summary>
+            <div class="faq-body"><p>Yes. Small cafes and food outlets get fast counter billing, menu management, stock updates and day-end reports without a complex setup.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-box">
+          <div class="section-num" style="justify-content:center;margin-bottom:20px;">GST Ready · Free Demo</div>
+          <h2 class="display">Bill smarter from tonight.</h2>
+          <p>Download DotERP and try restaurant billing live — table orders, KOT, split bills and day-end reports included.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="download.html">Download DotERP</a>
+            <a class="btn btn-outline" href="apps/vectorcraft.html">Explore UdyamApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  ﻿<footer>
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-cell foot-brand" style="background:var(--bg)">
+        <span class="logo-text"><span class="brand-mark">D</span>DotERP</span>
+        <p>DotERP is the best accounting software in India for accounting, GST billing, inventory and payroll — with free Excel-to-Tally import included.</p>
+        <a class="hud hud-faint mail" href="mailto:support@doterp.com">support@doterp.com</a>
+      </div>
+      <nav class="foot-cell" aria-label="DotERP Suite" style="background:var(--bg)">
+        <p class="hud hud-faint">DotERP Suite</p>
+        <ul>
+          <li><a href="studio.html">Overview</a></li>
+          <li><a href="ai-automation.html">AI Automation</a></li>
+          <li><a href="bookkeeping.html">Bookkeeping</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="download.html">Download</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-cell" aria-label="ERP Modules" style="background:var(--bg)">
+        <p class="hud hud-faint">ERP Modules</p>
+        <ul>
+          <li><a href="apps.html">All ERP Modules</a></li>
+          <li><a href="apps/photocraft.html">AccountsERP</a></li>
+          <li><a href="apps/vectorcraft.html">UdyamApp</a></li>
+          <li><a href="apps/lightcraft.html">ExcelToTally</a></li>
+          <li><a href="apps/filmcraft.html">InventoryERP</a></li>
+          <li><a href="apps/pdfcraft.html">TaxERP</a></li>
+          <li><a href="apps/effectcraft.html">PayrollERP</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-cell" aria-label="Resources" style="background:var(--bg)">
+        <p class="hud hud-faint">Resources</p>
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="apps/lightcraft.html">Excel to Tally</a></li>
+          <li><a href="support.html">Support &amp; Guides</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="support.html">Book Free Demo</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-cell" aria-label="Contact" style="background:var(--bg)">
+        <p class="hud hud-faint">Contact</p>
+        <ul>
+          <li><a href="support.html">Book Free Demo</a></li>
+          <li><a href="mailto:support@doterp.com">Email Support</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p class="hud hud-faint">© 2026 DotERP</p>
+      <p class="hud hud-faint">GST-ready ERP for Indian businesses</p>
+    </div>
+  </div>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
