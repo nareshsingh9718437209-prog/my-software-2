@@ -322,3 +322,6 @@ footer .foot-bottom .hud{font-size:.84rem;color:var(--muted-2);text-transform:no
 @media(max-width:900px){footer .foot-grid{grid-template-columns:1fr 1fr;gap:28px}footer .foot-brand{grid-column:1/-1}}
 @media(max-width:520px){footer .foot-grid{grid-template-columns:1fr}footer .foot-bottom{flex-direction:column;align-items:flex-start;gap:6px}}
 
+
+/* Footer grid: extra padding hatao (grey band) */
+footer .foot-grid{padding:0}

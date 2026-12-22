@@ -174,20 +174,23 @@
 </footer>
   <script src="../script.js"></script>
 <style id="footer-fix">
-/* Footer: foot-grid/foot-cell markup ke liye asal styles */
-footer{border-top:1px solid var(--line,rgba(15,23,42,.1));background:#f8fafc}
-footer .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1fr;gap:40px;padding:56px 0 40px;border-bottom:1px solid var(--line,rgba(15,23,42,.1))}
-footer .foot-cell{background:transparent!important}
-footer .foot-brand p{color:var(--muted,#64748b);font-size:.92rem;line-height:1.7;max-width:320px;margin:14px 0 18px}
-footer .foot-brand .mail{color:var(--muted,#64748b);font-size:.9rem}
-footer .foot-brand .mail:hover{color:var(--accent,#2563eb)}
-footer .foot-cell .hud{font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;color:#0f172a;font-weight:600;margin:0 0 14px;line-height:1.4}
-footer .foot-cell ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
-footer .foot-cell ul a{color:var(--muted,#64748b);font-size:.9rem}
-footer .foot-cell ul a:hover{color:var(--accent,#2563eb)}
-footer .foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 30px}
+/* Footer: har page par bilkul home jaisa */
+footer{border-top:1px solid var(--line,rgba(15,23,42,.1))}
+footer .foot-grid{display:grid;gap:1px;padding:0;background:var(--line,rgba(15,23,42,.1));grid-template-columns:1fr}
+@media(min-width:768px){footer .foot-grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:1024px){footer .foot-grid{grid-template-columns:2fr 1fr 1fr 1fr 1fr}}
+footer .foot-cell{background:var(--bg,#fff)!important;padding:24px}
+@media(min-width:768px){footer .foot-cell{padding:32px}footer .foot-brand{grid-column:span 4;padding:40px}}
+@media(min-width:1024px){footer .foot-brand{grid-column:span 1}}
+footer .foot-brand p{margin-top:16px;max-width:320px;line-height:1.65;color:var(--muted,#64748b)}
+footer .foot-brand a.mail{display:inline-block;margin-top:24px;color:var(--muted,#64748b)}
+footer .foot-brand a.mail:hover{color:var(--ink,#0f172a)}
+footer .foot-cell ul{margin-top:16px;display:flex;flex-direction:column;gap:10px}
+footer .foot-cell li a{color:var(--muted,#64748b);font-size:15px}
+footer .foot-cell li a:hover{color:var(--ink,#0f172a)}
+footer .foot-bottom{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line,rgba(15,23,42,.1));padding:16px 24px}
+@media(min-width:768px){footer .foot-bottom{flex-direction:row;align-items:center;justify-content:space-between;padding:16px 40px}}
+footer .foot-cell .hud{font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;color:#0f172a;font-weight:600;margin:0;line-height:1.4}
 footer .foot-bottom .hud{font-size:.84rem;color:var(--muted-2,#94a3b8);text-transform:none;letter-spacing:0;margin:0}
-@media(max-width:900px){footer .foot-grid{grid-template-columns:1fr 1fr;gap:28px}footer .foot-brand{grid-column:1/-1}}
-@media(max-width:520px){footer .foot-grid{grid-template-columns:1fr}footer .foot-bottom{flex-direction:column;align-items:flex-start;gap:6px}}
 </style></body>
 </html>
